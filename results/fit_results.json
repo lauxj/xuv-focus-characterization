@@ -1,0 +1,74 @@
+{
+  "report_method": {
+    "zr_mm": 1.683,
+    "zr_fit_error_mm": 0.107,
+    "waist_um": 5.76
+  },
+  "report_box_size_only": {
+    "zr_mm": 1.744,
+    "zr_fit_error_mm": 0.148,
+    "waist_um": 5.87
+  },
+  "corrected": {
+    "zr_mm": 0.969,
+    "zr_fit_error_mm": 0.123,
+    "waist_um": 4.37
+  },
+  "corrected_variations": {
+    "60 px box, report selection": {
+      "zr_mm": 0.896,
+      "zr_fit_error_mm": 0.088,
+      "waist_um": 4.2
+    },
+    "60 px box, including run 653": {
+      "zr_mm": 0.979,
+      "zr_fit_error_mm": 0.116,
+      "waist_um": 4.4
+    },
+    "60 px box, including runs 669-675": {
+      "zr_mm": 1.078,
+      "zr_fit_error_mm": 0.087,
+      "waist_um": 4.61
+    },
+    "80 px box, report selection": {
+      "zr_mm": 0.969,
+      "zr_fit_error_mm": 0.123,
+      "waist_um": 4.37
+    },
+    "80 px box, including run 653": {
+      "zr_mm": 1.031,
+      "zr_fit_error_mm": 0.131,
+      "waist_um": 4.51
+    },
+    "80 px box, including runs 669-675": {
+      "zr_mm": 1.201,
+      "zr_fit_error_mm": 0.112,
+      "waist_um": 4.87
+    },
+    "100 px box, report selection": {
+      "zr_mm": 0.977,
+      "zr_fit_error_mm": 0.128,
+      "waist_um": 4.39
+    },
+    "100 px box, including run 653": {
+      "zr_mm": 0.979,
+      "zr_fit_error_mm": 0.112,
+      "waist_um": 4.39
+    },
+    "100 px box, including runs 669-675": {
+      "zr_mm": 1.205,
+      "zr_fit_error_mm": 0.115,
+      "waist_um": 4.88
+    }
+  },
+  "corrected_range": {
+    "zr_mm": [
+      0.9,
+      1.21
+    ],
+    "waist_um": [
+      4.2,
+      4.9
+    ]
+  }
+}

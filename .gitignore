@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+.idea/
+.venv/
+*.h5
+*.pkl
+/data/
+
+# Local archives
+/release/
+/xuv_focus_raw_runs_635-675/

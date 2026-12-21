@@ -1,0 +1,5 @@
+h5py>=3.7
+matplotlib>=3.5
+numpy>=1.22
+scikit-image>=0.19
+scipy>=1.8
