@@ -1,15 +1,15 @@
 # Characteristics of an XUV laser beam in focus
 
+For my MSc semester project at ETH Zurich, I wanted to find out how large
+the XUV beam was at the focus compared with the helium droplets in Katharina
+Kolatzki’s diffraction experiment. The droplets were 4.5–5 µm across. Depending
+on where a droplet crossed the beam, only part of it might be illuminated.
+
 <p align="center">
   <a href="report/semester_project_report_2024.pdf"><img src="report/title_page.png" alt="Cover of my semester project report" width="300"></a>
   <br>
   <em>Report as submitted in June 2024 (click to see PDF).</em>
 </p>
-
-For my MSc semester project at ETH Zurich, I wanted to find out how large
-the XUV beam was at the focus compared with the helium droplets in Katharina
-Kolatzki’s diffraction experiment. The droplets were 4.5–5 µm across. Depending
-on where a droplet crossed the beam, only part of it might be illuminated.
 
 In 2024 I estimated an upper bound of **11.5 µm** for the beam diameter.
 In 2026 I went back to the same images to check how much the camera
