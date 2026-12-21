@@ -2,7 +2,7 @@
 
 I’ve kept the [report](semester_project_report_2024.pdf) as I submitted it
 in June 2024. In section 4 I suggested revisiting the camera background.
-I did that in 2026 and describe the [new analysis](../README.md#why-i-repeated-the-analysis)
+I did that in 2026 and describe the [new analysis](../README.md#effect-of-background-subtraction-on-the-rayleigh-length)
 in the README.
 
 ## Two corrections to the original report

@@ -44,7 +44,7 @@ I calculated the waist $w_0$ assuming an ideal Gaussian beam and a
 wavelength of 62 nm. The beam contains several
 harmonics, so this is an approximation.
 
-## Why I repeated the analysis
+## Effect of background subtraction on the Rayleigh length
 
 In my report I attributed the nearly flat signal around the focus to a detector
 limit. When I looked at the images again, I noticed that the background was
