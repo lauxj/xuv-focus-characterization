@@ -1,6 +1,10 @@
 # Characteristics of an XUV laser beam in focus
 
-<a href="report/semester_project_report_2024.pdf"><img align="right" width="170" src="report/title_page.png" alt="Cover of my semester project report"></a>
+<p align="center">
+  <a href="report/semester_project_report_2024.pdf"><img src="report/title_page.png" alt="Cover of my semester project report" width="300"></a>
+  <br>
+  <em>Report as submitted in June 2024 (click to see PDF).</em>
+</p>
 
 For my MSc semester project at ETH Zurich, I wanted to find out how large
 the XUV beam was at the focus compared with the helium droplets in Katharina
@@ -13,8 +17,6 @@ background affected the result. My revised estimate is **8.7 µm**.
 
 [My 2024 report](report/semester_project_report_2024.pdf) ·
 [Notes on the report](report/CORRECTIONS.md)
-
-<br clear="right">
 
 ## Measuring the focus
 
