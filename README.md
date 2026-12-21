@@ -31,11 +31,12 @@ are relative to the focus from my 2026 fit.
 
 ![Beam spots from 900 µm before to 1300 µm beyond the fitted focus](results/spots.png)
 
-Following section 4.6.2 of Björn Senfftleben’s PhD thesis, I assumed that
-the phosphor saturates and the light it emits scales with the illuminated
-area. The square root of the integrated signal is then proportional to the
-beam radius. I fitted the Gaussian beam model to estimate the focus
-position $z_0$ and the Rayleigh length $z_R$.
+I used the method Björn Senfftleben describes in his [PhD thesis][thesis]
+(section 4.6.2, pp. 90–91). I assumed that the phosphor saturates and that
+the light it emits scales with the illuminated area. The square root of
+the integrated signal is then proportional to the beam radius. I fitted
+the Gaussian beam model to estimate the focus position $z_0$ and the
+Rayleigh length $z_R$.
 
 $$w(z) = w_0\sqrt{1 + \left(\frac{z-z_0}{z_R}\right)^2}, \qquad w_0 = \sqrt{\frac{z_R\lambda}{\pi}}$$
 
@@ -116,7 +117,12 @@ python -m pytest
 
 I did this project in Prof. Daniela Rupp’s Nanostructures and Ultrafast
 X-Ray Science group at ETH Zurich. Katharina Kolatzki supervised my work
-and recorded the data for her helium droplet experiment. I based parts of
-my analysis on Björn Senfftleben’s notebooks and his PhD thesis,
-*Coherent diffractive imaging of electron dynamics in the attosecond domain*
-(TU Berlin, 2022).
+and recorded the data for her helium droplet experiment. Björn Senfftleben’s
+notebooks helped me write the analysis code.
+
+## Reference
+
+Björn Senfftleben. [*Coherent diffractive imaging of electron dynamics in the attosecond domain*][thesis].
+PhD thesis, Technische Universität Berlin, 2023. DOI [10.14279/depositonce-17407][thesis].
+
+[thesis]: https://doi.org/10.14279/depositonce-17407
